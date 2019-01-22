@@ -20,7 +20,7 @@ Install Vuetify
 
 ```git commit -m 'initial setup'```
 
-```npm run serve``` - check that you can run the development server. Goto http://localhost:8080 to confirm the app is running is ok. Vuetify add replaces the existing home screen with it's own.
+```npm run serve``` - Check that you can still run the development server successfully. Goto http://localhost:8080 to confirm that the app is running ok. Note that Vuetify replaces the existing home screen with it's own.
 
 Now setup git to be in sync with the fopvue github repo
 
