@@ -1,4 +1,6 @@
-# Install Vue and npm
+# Install Node.js and Vue
+
+Follow the instructions here: [Installation Vue CLI 3](https://cli.vuejs.org/guide/installation.html)
 
 # Clone fopvue Repo
 
