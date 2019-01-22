@@ -36,7 +36,7 @@ Now setup git to be in sync with the fopvue github repo
 
 ```git status``` You should see a message indicating that their is nothing to add or commit. In other words you have a new Vue project that is in sync with the master branch of fopvue
 
-```npm run serve```
+```npm run serve``` Confirm that you can still serve fopvue successfully on your local machine.
 
 
 
