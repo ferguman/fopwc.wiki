@@ -10,7 +10,7 @@ Follow the instructions here: [Installation of Vue CLI 3](https://cli.vuejs.org/
 
 ```npm install```
 
-```npm run serve``` - Check that you can run the development server. Goto http://localhost:8080 to confirm the app is running is ok.
+```npm run serve``` - Check that you can run the development server. Goto http://localhost:8080 to confirm that the app is running ok.
 
 
 
