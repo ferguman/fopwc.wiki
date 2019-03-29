@@ -2,9 +2,9 @@
 
 Follow the instructions here: [Installation of Vue CLI 3](https://cli.vuejs.org/guide/installation.html)
 
-# Clone fopvue Repo
+# Clone fopwc Repo
 
-```git clone https://github.com/ferguman/fopvue```
+```git clone https://github.com/ferguman/fopwc```
 
 # Create your local Vue project
 
