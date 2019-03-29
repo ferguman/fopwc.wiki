@@ -1,1 +1,4 @@
-Welcome to the fopvue wiki!
+fopwc wiki
+
+Resources:
+http://ui-patterns.com/patterns
